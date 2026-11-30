@@ -151,3 +151,10 @@ button {
     color: white;
     font-weight: 700;
 }
+
+.footer {
+    background: #1F2937;
+    padding: 35px;
+    text-align: center;
+    color: #F9FAF8;
+}
